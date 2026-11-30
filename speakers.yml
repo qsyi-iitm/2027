@@ -1,6 +1,11 @@
 # Invited speakers, sorted alphabetically by first name.
 # Fields: name, affiliation, country, photo (optional, path under assets/speakers/), url (optional, makes the card a link).
 
+- name: "Albert Rico"
+  affiliation: "University of Siegen"
+  country: "Germany"
+  photo: ""
+  url: "https://albertrico.com/"
 - name: "Arijit Sharma"
   affiliation: "IIT Tirupati"
   country: "India"

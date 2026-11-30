@@ -51,7 +51,7 @@ The [first edition](https://sites.google.com/physics.iitm.ac.in/qsyi-2025/) was 
 ```{=html}
 <div class="qgrid qgrid-4">
   <div class="qcard stat"><div class="num">5</div><div class="lbl">days</div></div>
-  <div class="qcard stat"><div class="num">24</div><div class="lbl">invited speakers</div></div>
+  <div class="qcard stat"><div class="num">25</div><div class="lbl">invited speakers</div></div>
   <div class="qcard stat"><div class="num">2</div><div class="lbl">public colloquia</div></div>
   <div class="qcard stat"><div class="num">Live</div><div class="lbl">streamed</div></div>
 </div>
